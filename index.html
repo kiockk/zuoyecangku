@@ -1,0 +1,107 @@
+<style>
+* {
+    list-style: none;
+    text-decoration: none;
+    font-size: 18px;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+.yijihezi {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 180px;
+    margin: 50px auto;
+}
+.yijiliebiao {
+    display: flex;
+    gap: 8px;
+}
+.yijiliebiao > li {
+    background: #f5f5f5;
+    width: 110px;
+    height: 44px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+    position: relative;
+    transition: all 0.2s ease;
+}
+.yijiliebiao > li:hover {
+    background: #ebebeb;
+    transform: translateY(-2px);
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+.erjihezi {
+    position: absolute;
+    top: 50px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 160px;
+    background: #f8f8f8;
+    border-radius: 8px;
+    display: none;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    padding: 8px 0;
+}
+.erjiliebiao > li {
+    display: flex;
+    justify-content: center;
+    margin: 8px 0;
+    padding: 4px 0;
+    border-radius: 4px;
+    transition: background 0.2s ease;
+}
+.erjiliebiao > li:hover {
+    background: #e8e8e8;
+}
+.yijiliebiao > li:hover .erjihezi {
+    display: block;
+}
+.yijihezi a {
+    display: block;
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    line-height: 44px;
+}
+</style>
+
+<div class="yijihezi">
+    <ul class="yijiliebiao">
+        <li>
+            <a href="#">视频/直播</a>
+            <div class="erjihezi">
+                <ul class="erjiliebiao">
+                    <li>抖音</li>
+                    <li>快手</li>
+                    <li>哔哩哔哩</li>
+                </ul>
+            </div>
+        </li>
+        <li>
+            <a href="#">游戏</a>
+            <div class="erjihezi">
+                <ul class="erjiliebiao">
+                    <li>三角洲行动</li>
+                    <li>战地6</li>
+                    <li>英雄联盟</li>
+                </ul>
+            </div>
+        </li>
+        <li>
+            <a href="#">音乐音频</a>
+            <div class="erjihezi">
+                <ul class="erjiliebiao">
+                    <li>酷狗音乐</li>
+                    <li>网易云音乐</li>
+                    <li>QQ音乐</li>
+                </ul>
+            </div>
+        </li>
+    </ul>
+</div>
